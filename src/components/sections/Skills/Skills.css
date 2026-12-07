@@ -1,0 +1,120 @@
+.skills__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.skills__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills__sort {
+  display: inline-flex;
+  padding: 0.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  gap: 0.2rem;
+}
+
+.skills__sort-btn {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--fg-muted);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.skills__sort-btn:hover {
+  color: var(--fg);
+}
+
+.skills__sort-btn.is-active {
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.skills__card {
+  padding: 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--gradient-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  animation: fadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    background-color 0.22s ease;
+}
+
+.skills__card:hover {
+  transform: translateY(-4px);
+  border-color: var(--fg);
+  background-color: var(--surface-hover);
+}
+
+.skills__card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.skills__name {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--fg);
+  line-height: 1.25;
+}
+
+.skills__tier {
+  display: inline-block;
+  margin-top: 0.2rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-subtle);
+}
+
+.skills__percent {
+  font-size: 0.92rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.skills__track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background-color: var(--surface-hover);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.skills__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--gradient-track);
+  transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}

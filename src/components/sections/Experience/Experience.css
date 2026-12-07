@@ -1,0 +1,155 @@
+.experience__timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-left: 2rem;
+}
+
+.experience__timeline::before {
+  content: '';
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  left: 9px;
+  width: 2px;
+  background-color: var(--border);
+}
+
+.experience__item {
+  position: relative;
+  cursor: pointer;
+}
+
+.experience__marker {
+  position: absolute;
+  left: -2rem;
+  top: 1.65rem;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.experience__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--bg);
+  border: 2.5px solid var(--fg);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.experience__item.is-selected .experience__dot,
+.experience__item:hover .experience__dot {
+  background-color: var(--fg);
+  transform: scale(1.2);
+}
+
+.experience__dot.is-current::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 1.5px solid var(--fg);
+  animation: pulseRing 2.2s ease-in-out infinite;
+}
+
+.experience__card {
+  padding: clamp(1.35rem, 3vw, 1.85rem);
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--gradient-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.experience__item:hover .experience__card,
+.experience__item.is-selected .experience__card {
+  transform: translateX(4px);
+  border-color: var(--fg);
+  background-color: var(--surface-hover);
+}
+
+.experience__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.experience__company-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.experience__role {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.experience__badge {
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+.experience__company {
+  margin-top: 0.2rem;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--fg-muted);
+}
+
+.experience__period {
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+.experience__desc {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--fg-muted);
+}
+
+.experience__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .experience__timeline {
+    padding-left: 1.5rem;
+  }
+
+  .experience__timeline::before {
+    left: 6px;
+  }
+
+  .experience__marker {
+    left: -1.5rem;
+    width: 14px;
+    height: 14px;
+  }
+}

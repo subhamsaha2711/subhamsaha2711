@@ -1,0 +1,131 @@
+.testimonials__stage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.testimonials__featured {
+  padding: clamp(1.75rem, 4vw, 3rem);
+  border-radius: 24px;
+  border: 1px solid var(--border-strong);
+  background: var(--gradient-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.testimonials__quote-icon {
+  color: var(--fg);
+  opacity: 0.85;
+}
+
+.testimonials__quote {
+  font-size: clamp(1.22rem, 2.5vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.48;
+  letter-spacing: -0.015em;
+  color: var(--fg);
+  animation: fadeUp 0.35s ease forwards;
+}
+
+.testimonials__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.testimonials__author {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.testimonials__role {
+  font-size: 0.86rem;
+  color: var(--fg-muted);
+  margin-top: 0.15rem;
+}
+
+.testimonials__controls {
+  display: inline-flex;
+  gap: 0.6rem;
+}
+
+.testimonials__nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface);
+  color: var(--fg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.testimonials__nav-btn:hover {
+  background-color: var(--fg);
+  color: var(--bg);
+  transform: scale(1.06);
+}
+
+.testimonials__prev-icon {
+  transform: rotate(180deg);
+}
+
+.testimonials__selector {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.testimonials__mini-card {
+  text-align: left;
+  padding: 1.1rem 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  transition:
+    background-color 0.22s ease,
+    color 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.22s ease;
+}
+
+.testimonials__mini-card:hover {
+  border-color: var(--fg);
+  transform: translateY(-2px);
+}
+
+.testimonials__mini-card.is-active {
+  background-color: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+}
+
+.testimonials__mini-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.testimonials__mini-role {
+  font-size: 0.8rem;
+  opacity: 0.72;
+}
+
+@media (max-width: 720px) {
+  .testimonials__selector {
+    grid-template-columns: 1fr;
+  }
+}

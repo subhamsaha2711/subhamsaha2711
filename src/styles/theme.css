@@ -1,0 +1,90 @@
+/* ==========================================================================
+   SINGLE SOURCE OF TRUTH FOR ALL PORTFOLIO COLORS
+   Change --color-dark and --color-light below to re-theme the entire site.
+   ========================================================================== */
+:root {
+  --color-dark: #000;
+  --color-light: #fff;
+
+  /* Default surface tokens (overridden per alternating section) */
+  --bg: var(--color-dark);
+  --fg: var(--color-light);
+  --fg-muted: color-mix(in srgb, var(--fg) 72%, transparent);
+  --fg-subtle: color-mix(in srgb, var(--fg) 52%, transparent);
+  --surface: color-mix(in srgb, var(--fg) 5%, transparent);
+  --surface-hover: color-mix(in srgb, var(--fg) 10%, transparent);
+  --border: color-mix(in srgb, var(--fg) 18%, transparent);
+  --border-strong: color-mix(in srgb, var(--fg) 45%, transparent);
+
+  /* Low-intensity monochrome gradients derived strictly from the two tokens */
+  --gradient-subtle: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--fg) 7%, transparent) 0%,
+    transparent 60%,
+    color-mix(in srgb, var(--fg) 4%, transparent) 100%
+  );
+  --gradient-radial: radial-gradient(
+    circle at 50% 0%,
+    color-mix(in srgb, var(--fg) 10%, transparent) 0%,
+    transparent 65%
+  );
+  --gradient-track: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--fg) 65%, transparent),
+    var(--fg)
+  );
+}
+
+.section--dark {
+  --bg: var(--color-dark);
+  --fg: var(--color-light);
+  --fg-muted: color-mix(in srgb, var(--color-light) 74%, transparent);
+  --fg-subtle: color-mix(in srgb, var(--color-light) 52%, transparent);
+  --surface: color-mix(in srgb, var(--color-light) 5%, transparent);
+  --surface-hover: color-mix(in srgb, var(--color-light) 11%, transparent);
+  --border: color-mix(in srgb, var(--color-light) 18%, transparent);
+  --border-strong: color-mix(in srgb, var(--color-light) 50%, transparent);
+  --gradient-subtle: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-light) 8%, transparent) 0%,
+    transparent 60%,
+    color-mix(in srgb, var(--color-light) 4%, transparent) 100%
+  );
+  --gradient-radial: radial-gradient(
+    circle at 50% 0%,
+    color-mix(in srgb, var(--color-light) 11%, transparent) 0%,
+    transparent 68%
+  );
+  --gradient-track: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--color-light) 60%, transparent),
+    var(--color-light)
+  );
+}
+
+.section--light {
+  --bg: var(--color-light);
+  --fg: var(--color-dark);
+  --fg-muted: color-mix(in srgb, var(--color-dark) 74%, transparent);
+  --fg-subtle: color-mix(in srgb, var(--color-dark) 54%, transparent);
+  --surface: color-mix(in srgb, var(--color-dark) 4%, transparent);
+  --surface-hover: color-mix(in srgb, var(--color-dark) 9%, transparent);
+  --border: color-mix(in srgb, var(--color-dark) 16%, transparent);
+  --border-strong: color-mix(in srgb, var(--color-dark) 48%, transparent);
+  --gradient-subtle: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-dark) 6%, transparent) 0%,
+    transparent 60%,
+    color-mix(in srgb, var(--color-dark) 3%, transparent) 100%
+  );
+  --gradient-radial: radial-gradient(
+    circle at 50% 0%,
+    color-mix(in srgb, var(--color-dark) 8%, transparent) 0%,
+    transparent 68%
+  );
+  --gradient-track: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--color-dark) 60%, transparent),
+    var(--color-dark)
+  );
+}
