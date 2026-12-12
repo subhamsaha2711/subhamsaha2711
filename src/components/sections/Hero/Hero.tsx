@@ -41,9 +41,6 @@ export function Hero() {
 
   return (
     <section id="hero" className="portfolio-section section--dark hero">
-      <div className="hero__backdrop" aria-hidden="true" />
-      <div className="hero__grid-bg" aria-hidden="true" />
-
       <div className="section-inner hero__container">
         <div className="hero__main">
           <div className="hero__meta">
@@ -75,10 +72,11 @@ export function Hero() {
           </p>
 
           <div className="hero__actions">
-            <a href="#projects" className="btn btn--primary">
-              <span>Explore Projects</span>
+            <a href={`${import.meta.env.BASE_URL}resume.pdf`} download="Subham_Saha_Resume.pdf" className="btn btn--primary">
+              <span>Download Resume</span>
               <ArrowDown size={15} />
             </a>
+
             <a href="#contact" className="btn btn--outline">
               <span>Get in Touch</span>
               <ArrowRight size={15} />
